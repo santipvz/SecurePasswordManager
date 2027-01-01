@@ -12,7 +12,7 @@
     "tauri": "tauri"
   },
   "dependencies": {
-    "@fontsource/inter": "5.3.1",
+    "@fontsource/inter": "6.0.0",
     "@lucide/svelte": "1.90.0",
     "@tauri-apps/api": "2.13.0",
     "svelte": "5.60.2"
